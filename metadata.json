@@ -1,0 +1,40 @@
+{
+  "n_rows": 900,
+  "n_features": 5,
+  "n_train": 720,
+  "n_test": 180,
+  "repeats": 5,
+  "levels": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "data_seed": 42,
+  "split_seed": 42,
+  "mask_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004
+  ],
+  "classes": {
+    "освоено": 465,
+    "нужна практика": 288,
+    "повторить тему": 147
+  },
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "timing": "perf_counter; imputer fit_transform(train) + transform(test); excludes scaler/classifier; single-thread CPU",
+  "metric_scope": "Primary: artificially hidden TEST cells only. *_all_hidden: hidden train+test cells.",
+  "normalization": "Observed training standard deviation from StandardScaler for each feature.",
+  "data_sha256": "09e2045282a331c9c42b5ac761a272a4d431f27c36df90f03a6782ad668129a5",
+  "n_convergence_warnings": 0
+}

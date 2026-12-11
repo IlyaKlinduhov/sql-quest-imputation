@@ -1,0 +1,2 @@
+﻿method,accuracy,f1_macro,f1_weighted,n_train,n_test
+CompleteData,0.8555555556,0.8626541786,0.8533186157,720,180
